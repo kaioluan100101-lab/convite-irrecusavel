@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="Carta aberta com coração">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdfd"/><stop offset="1" stop-color="#f9dfe7"/></linearGradient>
+    <linearGradient id="env" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#f7b8ca"/><stop offset="1" stop-color="#e987a4"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#bd6682" flood-opacity=".22"/></filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M95 225 250 115 405 225 405 375 95 375Z" fill="url(#paper)" stroke="#efb6c7" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M95 225 250 325 405 225" fill="none" stroke="#eaa2b8" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M95 375 210 270 250 300 290 270 405 375Z" fill="url(#env)" stroke="#e58ba7" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M95 225 250 325 405 225" fill="#f4b4c6" opacity=".55"/>
+    <path d="M250 255c-13-15-38-5-35 15 2 17 35 39 35 39s33-22 35-39c3-20-22-30-35-15Z" fill="#e85d83"/>
+    <path d="M250 255c-13-15-38-5-35 15 2 17 35 39 35 39s33-22 35-39c3-20-22-30-35-15Z" fill="none" stroke="#fff4f7" stroke-width="3"/>
+  </g>
+  <g fill="#e66d91">
+    <path d="M250 88c-8-9-22-3-20 9 1 10 20 23 20 23s19-13 20-23c2-12-12-18-20-9Z"/>
+    <path d="M190 145c-5-6-14-2-13 6 1 7 13 15 13 15s12-8 13-15c1-8-8-12-13-6Z" opacity=".75"/>
+    <path d="M310 145c-5-6-14-2-13 6 1 7 13 15 13 15s12-8 13-15c1-8-8-12-13-6Z" opacity=".75"/>
+  </g>
+  <g fill="none" stroke="#e99bb2" stroke-width="4" stroke-linecap="round" opacity=".8">
+    <path d="M250 55v-13M170 100l-9-9M330 100l9-9"/>
+  </g>
+</svg>
