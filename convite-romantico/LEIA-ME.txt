@@ -1,0 +1,19 @@
+CONVITE ROMÂNTICO
+
+Estrutura:
+- index.html       página principal
+- css/style.css    estilos e animações
+- js/script.js     interações dos botões e corações
+- images/letter.svg ilustração da carta
+
+Como abrir:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta convite-romantico.
+3. Dê dois cliques em index.html.
+
+Observação:
+As fontes do Google Fonts precisam de internet para carregar. O restante do site funciona localmente.
+
+
+AVISO PELO WHATSAPP
+Quando ela clicar em SIM, o site abre o WhatsApp no número configurado com uma mensagem pronta. Para a mensagem chegar, é necessário tocar em Enviar no WhatsApp. Isso não envia a resposta silenciosamente nem confirma que ela enviou.
